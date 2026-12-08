@@ -1,0 +1,4 @@
+USE handatala;
+
+ALTER TABLE users
+  ADD COLUMN is_active BOOLEAN NOT NULL DEFAULT TRUE AFTER stall_id;
